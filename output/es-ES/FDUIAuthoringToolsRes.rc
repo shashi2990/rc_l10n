@@ -1,0 +1,615 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ESN)
+#ifdef _WIN32
+LANGUAGE LANG_SPANISH, SUBLANG_SPANISH_MODERN
+#pragma code_page(65001)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+AT_IDI_LAYOUT           ICON                    "Res\\icolayout.ico"
+AT_IDI_RIGHT            ICON                    "Res\\right.ico"
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#include ""utx\\UTxVersionInfoBlock.h""\r\n"
+    "UTX_VERSION_INFO(FDUIAuthoringToolsRes)\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+AT_IDD_LAYOUT DIALOGEX 0, 0, 398, 172
+STYLE DS_SETFONT | DS_FIXEDSYS | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    LTEXT           "Category",IDC_STATIC,0,0,97,10  // [L10N-FAILED:es-ES] kept English: AT_IDD_LAYOUT:IDC_STATIC@L69
+    GROUPBOX        "iMate Mapping",IDC_STATIC,0,30,265,142  // [L10N-FAILED:es-ES] kept English: AT_IDD_LAYOUT:IDC_STATIC@L70
+    CONTROL         "",AT_IDC_LIST_IMATEMAPPING,"SysListView32",LVS_REPORT | LVS_SINGLESEL | LVS_OWNERDRAWFIXED | LVS_ALIGNLEFT | LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,42,254,125
+    GROUPBOX        "iMate Guide",AT_IDC_STATIC_PICTUREDESC,270,30,128,142  // [L10N-FAILED:es-ES] kept English: AT_IDD_LAYOUT:AT_IDC_STATIC_PICTUREDESC@L72
+    CONTROL         "",AT_IDC_STATIC_PICTURE,"Static",SS_OWNERDRAW,276,42,115,125
+    PUSHBUTTON      "Button1",AT_IDC_SELECT_BUTTON,340,8,50,14,NOT WS_VISIBLE
+    CONTROL         "",AT_IDC_UPDATECTL_CATEGORY,
+                    "{4EED8BFD-4B7C-49CD-AED5-50CD453E3FD7}",WS_TABSTOP,0,12,227,14
+END
+
+AT_IDD_PARAMMAPPING DIALOGEX 0, 0, 473, 252
+STYLE DS_SETFONT | DS_FIXEDSYS | DS_CONTROL | WS_CHILD
+FONT 8, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",AT_IDC_LIST_PARAMMAPPING,
+                    "{4EED8BFD-4B7C-49CD-AED5-50CD453E3FD7}",WS_TABSTOP,0,0,473,252
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// PNG
+//
+
+AT_PNG_COUNTERSUNKBOLTS_0 PNG                     "Res\\CountersunkBolts_0.png"
+AT_PNG_COUNTERSUNKBOLTS_1 PNG                     "Res\\CountersunkBolts_1.png"
+AT_PNG_COUNTERSUNKBOLTS_2 PNG                     "Res\\CountersunkBolts_2.png"
+AT_PNG_COTTERPINS_2     PNG                     "Res\\CotterPins_2.png"
+AT_PNG_COTTERPINS_0     PNG                     "Res\\CotterPins_0.png"
+AT_PNG_COTTERPINS_1     PNG                     "Res\\CotterPins_1.png"
+AT_PNG_TAPERWASHERS_0   PNG                     "Res\\TaperWashers_0.png"
+AT_PNG_TAPERWASHERS_1   PNG                     "Res\\TaperWashers_1.png"
+AT_PNG_TAPERWASHERS_2   PNG                     "Res\\TaperWashers_2.png"
+AT_PNG_COUNTERSUNKSHEETMETALBOLTS_0 PNG                     "Res\\CountersunkSheetMetalBolts_0.png"
+AT_PNG_COUNTERSUNKSHEETMETALBOLTS_1 PNG                     "Res\\CountersunkSheetMetalBolts_1.png"
+AT_PNG_COUNTERSUNKSHEETMETALBOLTS_2 PNG                     "Res\\CountersunkSheetMetalBolts_2.png"
+AT_PNG_CYLINDRICALROLLERBEARINGS_0 PNG                     "Res\\CylindricalRollerBearings_0.png"
+AT_PNG_CYLINDRICALROLLERBEARINGS_1 PNG                     "Res\\CylindricalRollerBearings_1.png"
+AT_PNG_CYLINDRICALROLLERBEARINGS_2 PNG                     "Res\\CylindricalRollerBearings_2.png"
+AT_PNG_CYLINDRICALROLLERBEARINGS_3 PNG                     "Res\\CylindricalRollerBearings_3.png"
+AT_PNG_CYLINDRICALROLLERBEARINGS_4 PNG                     "Res\\CylindricalRollerBearings_4.png"
+AT_PNG_CYLINDRICALROLLERTHRUSTBEARINGS_0 PNG                     "Res\\CylindricalRollerThrustBearings_0.png"
+AT_PNG_CYLINDRICALROLLERTHRUSTBEARINGS_1 PNG                     "Res\\CylindricalRollerThrustBearings_1.png"
+AT_PNG_CYLINDRICALROLLERTHRUSTBEARINGS_2 PNG                     "Res\\CylindricalRollerThrustBearings_2.png"
+AT_PNG_CYLINDRICALROLLERTHRUSTBEARINGS_3 PNG                     "Res\\CylindricalRollerThrustBearings_3.png"
+AT_PNG_CYLINDRICALROLLERTHRUSTBEARINGS_4 PNG                     "Res\\CylindricalRollerThrustBearings_4.png"
+AT_PNG_CLEVISPINSWITHHEAD_0 PNG                     "Res\\ClevisPinsWithHead_0.png"
+AT_PNG_CLEVISPINSWITHHEAD_1 PNG                     "Res\\ClevisPinsWithHead_1.png"
+AT_PNG_CLEVISPINSWITHHEAD_2 PNG                     "Res\\ClevisPinsWithHead_2.png"
+AT_PNG_COUNTERSUNKSELFTAPPINGBOLTS_0 PNG                     "Res\\CountersunkSelfTappingBolts_0.png"
+AT_PNG_COUNTERSUNKSELFTAPPINGBOLTS_2 PNG                     "Res\\CountersunkSelfTappingBolts_2.png"
+AT_PNG_COUNTERSUNKSELFTAPPINGBOLTS_1 PNG                     "Res\\CountersunkSelfTappingBolts_1.png"
+AT_PNG_FOURPOINTBALLBEARINGS_4 PNG                     "Res\\FourPointBallBearings_4.png"
+AT_PNG_DEEPGROOVEBALLBEARINGS_4 PNG                     "Res\\DeepGrooveBallBearings_4.png"
+AT_PNG_DEEPGROOVEBALLBEARINGS_0 PNG                     "Res\\DeepGrooveBallBearings_0.png"
+AT_PNG_DEEPGROOVEBALLBEARINGS_1 PNG                     "Res\\DeepGrooveBallBearings_1.png"
+AT_PNG_DEEPGROOVEBALLBEARINGS_2 PNG                     "Res\\DeepGrooveBallBearings_2.png"
+AT_PNG_DEEPGROOVEBALLBEARINGS_3 PNG                     "Res\\DeepGrooveBallBearings_3.png"
+AT_PNG_DOUBLEDIRECTIONTHRUSTBALLBEARINGS_0 PNG                     "Res\\DoubleDirectionThrustBallBearings_0.png"
+AT_PNG_DOUBLEDIRECTIONTHRUSTBALLBEARINGS_1 PNG                     "Res\\DoubleDirectionThrustBallBearings_1.png"
+AT_PNG_DOUBLEDIRECTIONTHRUSTBALLBEARINGS_2 PNG                     "Res\\DoubleDirectionThrustBallBearings_2.png"
+AT_PNG_DOUBLEDIRECTIONTHRUSTBALLBEARINGS_3 PNG                     "Res\\DoubleDirectionThrustBallBearings_3.png"
+AT_PNG_DOUBLEDIRECTIONTHRUSTBALLBEARINGS_4 PNG                     "Res\\DoubleDirectionThrustBallBearings_4.png"
+AT_PNG_DOUBLEROWANGULARBALLBEARINGS_0 PNG                     "Res\\DoubleRowAngularBallBearings_0.png"
+AT_PNG_DOUBLEROWANGULARBALLBEARINGS_1 PNG                     "Res\\DoubleRowAngularBallBearings_1.png"
+AT_PNG_DOUBLEROWANGULARBALLBEARINGS_2 PNG                     "Res\\DoubleRowAngularBallBearings_2.png"
+AT_PNG_DOUBLEROWANGULARBALLBEARINGS_3 PNG                     "Res\\DoubleRowAngularBallBearings_3.png"
+AT_PNG_DOUBLEROWANGULARBALLBEARINGS_4 PNG                     "Res\\DoubleRowAngularBallBearings_4.png"
+AT_PNG_DOUBLEROWCYLINDRICALROLLERBEARINGS_0 PNG                     "Res\\DoubleRowCylindricalRollerBearings_0.png"
+AT_PNG_DOUBLEROWCYLINDRICALROLLERBEARINGS_1 PNG                     "Res\\DoubleRowCylindricalRollerBearings_1.png"
+AT_PNG_DOUBLEROWCYLINDRICALROLLERBEARINGS_2 PNG                     "Res\\DoubleRowCylindricalRollerBearings_2.png"
+AT_PNG_DOUBLEROWCYLINDRICALROLLERBEARINGS_4 PNG                     "Res\\DoubleRowCylindricalRollerBearings_4.png"
+AT_PNG_DOUBLEROWCYLINDRICALROLLERBEARINGS_3 PNG                     "Res\\DoubleRowCylindricalRollerBearings_3.png"
+AT_PNG_DOUBLEROWTAPEREDROLLERBEARINGS_0 PNG                     "Res\\DoubleRowTaperedRollerBearings_0.png"
+AT_PNG_DOUBLEROWTAPEREDROLLERBEARINGS_1 PNG                     "Res\\DoubleRowTaperedRollerBearings_1.png"
+AT_PNG_DOUBLEROWTAPEREDROLLERBEARINGS_2 PNG                     "Res\\DoubleRowTaperedRollerBearings_2.png"
+AT_PNG_DOUBLEROWTAPEREDROLLERBEARINGS_3 PNG                     "Res\\DoubleRowTaperedRollerBearings_3.png"
+AT_PNG_DOUBLEROWTAPEREDROLLERBEARINGS_4 PNG                     "Res\\DoubleRowTaperedRollerBearings_4.png"
+AT_PNG_DRILLEDSHANKCLEVISPINSWITHHEAD_0 PNG                     "Res\\DrilledShankClevisPinsWithHead_0.png"
+AT_PNG_DRILLEDSHANKCLEVISPINSWITHHEAD_1 PNG                     "Res\\DrilledShankClevisPinsWithHead_1.png"
+AT_PNG_DRILLEDSHANKCLEVISPINSWITHHEAD_2 PNG                     "Res\\DrilledShankClevisPinsWithHead_2.png"
+AT_PNG_DRILLEDSHANKCLEVISPINSWITHHEAD_3 PNG                     "Res\\DrilledShankClevisPinsWithHead_3.png"
+AT_PNG_EXTERNALCIRCLIPS_0 PNG                     "Res\\ExternalCirclips_0.png"
+AT_PNG_EXTERNALCIRCLIPS_1 PNG                     "Res\\ExternalCirclips_1.png"
+AT_PNG_EXTERNALCIRCLIPS_2 PNG                     "Res\\ExternalCirclips_2.png"
+AT_PNG_EXTERNALCIRCLIPS_3 PNG                     "Res\\ExternalCirclips_3.png"
+AT_PNG_FOURPOINTBALLBEARINGS_0 PNG                     "Res\\FourPointBallBearings_0.png"
+AT_PNG_FOURPOINTBALLBEARINGS_1 PNG                     "Res\\FourPointBallBearings_1.png"
+AT_PNG_FOURPOINTBALLBEARINGS_2 PNG                     "Res\\FourPointBallBearings_2.png"
+AT_PNG_FOURPOINTBALLBEARINGS_3 PNG                     "Res\\FourPointBallBearings_3.png"
+AT_PNG_HEXSLOTTEDNUTS_6 PNG                     "Res\\HexSlottedNuts_6.png"
+AT_PNG_HEXFLANGEDNUTS_0 PNG                     "Res\\HexFlangedNuts_0.png"
+AT_PNG_HEXFLANGEDNUTS_1 PNG                     "Res\\HexFlangedNuts_1.png"
+AT_PNG_HEXFLANGEDNUTS_2 PNG                     "Res\\HexFlangedNuts_2.png"
+AT_PNG_HEXFLANGEDNUTS_3 PNG                     "Res\\HexFlangedNuts_3.png"
+AT_PNG_HEXHEADBOLTS_0   PNG                     "Res\\HexHeadBolts_0.png"
+AT_PNG_HEXHEADBOLTS_1   PNG                     "Res\\HexHeadBolts_1.png"
+AT_PNG_HEXHEADBOLTS_2   PNG                     "Res\\HexHeadBolts_2.png"
+AT_PNG_HEXHEADDRILLEDSHANKBOLTS_0 PNG                     "Res\\HexHeadDrilledShankBolts_0.png"
+AT_PNG_HEXHEADDRILLEDSHANKBOLTS_1 PNG                     "Res\\HexHeadDrilledShankBolts_1.png"
+AT_PNG_HEXHEADDRILLEDSHANKBOLTS_2 PNG                     "Res\\HexHeadDrilledShankBolts_2.png"
+AT_PNG_HEXHEADDRILLEDSHANKBOLTS_3 PNG                     "Res\\HexHeadDrilledShankBolts_3.png"
+AT_PNG_HEXHEADFLANGEDBOLTS_0 PNG                     "Res\\HexHeadFlangedBolts_0.png"
+AT_PNG_HEXHEADFLANGEDBOLTS_1 PNG                     "Res\\HexHeadFlangedBolts_1.png"
+AT_PNG_HEXHEADFLANGEDBOLTS_2 PNG                     "Res\\HexHeadFlangedBolts_2.png"
+AT_PNG_HEXHEADFLANGEDSELFTAPPINGBOLTS_0 PNG                     "Res\\HexHeadFlangedSelfTappingBolts_0.png"
+AT_PNG_HEXHEADFLANGEDSELFTAPPINGBOLTS_1 PNG                     "Res\\HexHeadFlangedSelfTappingBolts_1.png"
+AT_PNG_HEXHEADFLANGEDSELFTAPPINGBOLTS_2 PNG                     "Res\\HexHeadFlangedSelfTappingBolts_2.png"
+AT_PNG_HEXHEADFLANGEDSHEETMETALBOLTS_0 PNG                     "Res\\HexHeadFlangedSheetMetalBolts_0.png"
+AT_PNG_HEXHEADFLANGEDSHEETMETALBOLTS_1 PNG                     "Res\\HexHeadFlangedSheetMetalBolts_1.png"
+AT_PNG_HEXHEADFLANGEDSHEETMETALBOLTS_2 PNG                     "Res\\HexHeadFlangedSheetMetalBolts_2.png"
+AT_PNG_HEXHEADSELFTAPPINGBOLTS_0 PNG                     "Res\\HexHeadSelfTappingBolts_0.png"
+AT_PNG_HEXHEADSELFTAPPINGBOLTS_1 PNG                     "Res\\HexHeadSelfTappingBolts_1.png"
+AT_PNG_HEXHEADSELFTAPPINGBOLTS_2 PNG                     "Res\\HexHeadSelfTappingBolts_2.png"
+AT_PNG_HEXHEADSHEETMETALBOLTS_0 PNG                     "Res\\HexHeadSheetMetalBolts_0.png"
+AT_PNG_HEXHEADSHEETMETALBOLTS_1 PNG                     "Res\\HexHeadSheetMetalBolts_1.png"
+AT_PNG_HEXHEADSHEETMETALBOLTS_2 PNG                     "Res\\HexHeadSheetMetalBolts_2.png"
+AT_PNG_HEXHEADSHOULDERBOLTS_0 PNG                     "Res\\HexHeadShoulderBolts_0.png"
+AT_PNG_HEXHEADSHOULDERBOLTS_1 PNG                     "Res\\HexHeadShoulderBolts_1.png"
+AT_PNG_HEXHEADSHOULDERBOLTS_2 PNG                     "Res\\HexHeadShoulderBolts_2.png"
+AT_PNG_HEXNUTS_0        PNG                     "Res\\HexNuts_0.png"
+AT_PNG_HEXNUTS_1        PNG                     "Res\\HexNuts_1.png"
+AT_PNG_HEXNUTS_2        PNG                     "Res\\HexNuts_2.png"
+AT_PNG_HEXNUTS_3        PNG                     "Res\\HexNuts_3.png"
+AT_PNG_HEXSLOTTEDNUTS_0 PNG                     "Res\\HexSlottedNuts_0.png"
+AT_PNG_HEXSLOTTEDNUTS_1 PNG                     "Res\\HexSlottedNuts_1.png"
+AT_PNG_HEXSLOTTEDNUTS_2 PNG                     "Res\\HexSlottedNuts_2.png"
+AT_PNG_HEXSLOTTEDNUTS_3 PNG                     "Res\\HexSlottedNuts_3.png"
+AT_PNG_HEXSLOTTEDNUTS_4 PNG                     "Res\\HexSlottedNuts_4.png"
+AT_PNG_HEXSLOTTEDNUTS_5 PNG                     "Res\\HexSlottedNuts_5.png"
+AT_PNG_ROUNDHEADSHEETMETALBOLTS_2 PNG                     "Res\\RoundHeadSheetMetalBolts_2.png"
+AT_PNG_INTERNALCIRCLIPS_0 PNG                     "Res\\InternalCirclips_0.png"
+AT_PNG_INTERNALCIRCLIPS_1 PNG                     "Res\\InternalCirclips_1.png"
+AT_PNG_INTERNALCIRCLIPS_2 PNG                     "Res\\InternalCirclips_2.png"
+AT_PNG_INTERNALCIRCLIPS_3 PNG                     "Res\\InternalCirclips_3.png"
+AT_PNG_NEEDLEROLLERBEARINGS_0 PNG                     "Res\\NeedleRollerBearings_0.png"
+AT_PNG_NEEDLEROLLERBEARINGS_1 PNG                     "Res\\NeedleRollerBearings_1.png"
+AT_PNG_NEEDLEROLLERBEARINGS_2 PNG                     "Res\\NeedleRollerBearings_2.png"
+AT_PNG_NEEDLEROLLERBEARINGS_3 PNG                     "Res\\NeedleRollerBearings_3.png"
+AT_PNG_NEEDLEROLLERBEARINGS_4 PNG                     "Res\\NeedleRollerBearings_4.png"
+AT_PNG_PLAINWASHERS_0   PNG                     "Res\\PlainWashers_0.png"
+AT_PNG_PLAINWASHERS_1   PNG                     "Res\\PlainWashers_1.png"
+AT_PNG_PLAINWASHERS_2   PNG                     "Res\\PlainWashers_2.png"
+AT_PNG_ROUNDHEADBOLTS_0 PNG                     "Res\\RoundHeadBolts_0.png"
+AT_PNG_ROUNDHEADBOLTS_1 PNG                     "Res\\RoundHeadBolts_1.png"
+AT_PNG_ROUNDHEADBOLTS_2 PNG                     "Res\\RoundHeadBolts_2.png"
+AT_PNG_ROUNDHEADSELFTAPPINGBOLTS_0 PNG                     "Res\\RoundHeadSelfTappingBolts_0.png"
+AT_PNG_ROUNDHEADSELFTAPPINGBOLTS_1 PNG                     "Res\\RoundHeadSelfTappingBolts_1.png"
+AT_PNG_ROUNDHEADSELFTAPPINGBOLTS_2 PNG                     "Res\\RoundHeadSelfTappingBolts_2.png"
+AT_PNG_ROUNDHEADSHEETMETALBOLTS_0 PNG                     "Res\\RoundHeadSheetMetalBolts_0.png"
+AT_PNG_ROUNDHEADSHEETMETALBOLTS_1 PNG                     "Res\\RoundHeadSheetMetalBolts_1.png"
+AT_PNG_SQUAREHEADBOLTS_2 PNG                     "Res\\SquareHeadBolts_2.png"
+AT_PNG_SELFALIGNINGBALLBEARINGS_0 PNG                     "Res\\SelfAligningBallBearings_0.png"
+AT_PNG_SELFALIGNINGBALLBEARINGS_1 PNG                     "Res\\SelfAligningBallBearings_1.png"
+AT_PNG_SELFALIGNINGBALLBEARINGS_2 PNG                     "Res\\SelfAligningBallBearings_2.png"
+AT_PNG_SELFALIGNINGBALLBEARINGS_3 PNG                     "Res\\SelfAligningBallBearings_3.png"
+AT_PNG_SELFALIGNINGBALLBEARINGS_4 PNG                     "Res\\SelfAligningBallBearings_4.png"
+AT_PNG_SOCKETHEADBOLTS_0 PNG                     "Res\\SocketHeadBolts_0.png"
+AT_PNG_SOCKETHEADBOLTS_1 PNG                     "Res\\SocketHeadBolts_1.png"
+AT_PNG_SOCKETHEADBOLTS_2 PNG                     "Res\\SocketHeadBolts_2.png"
+AT_PNG_SOCKETHEADSHOULDERBOLTS_0 PNG                     "Res\\SocketHeadShoulderBolts_0.png"
+AT_PNG_SOCKETHEADSHOULDERBOLTS_1 PNG                     "Res\\SocketHeadShoulderBolts_1.png"
+AT_PNG_SOCKETHEADSHOULDERBOLTS_2 PNG                     "Res\\SocketHeadShoulderBolts_2.png"
+AT_PNG_SPHERICALROLLERBEARINGS_0 PNG                     "Res\\SphericalRollerBearings_0.png"
+AT_PNG_SPHERICALROLLERBEARINGS_1 PNG                     "Res\\SphericalRollerBearings_1.png"
+AT_PNG_SPHERICALROLLERBEARINGS_2 PNG                     "Res\\SphericalRollerBearings_2.png"
+AT_PNG_SPHERICALROLLERBEARINGS_3 PNG                     "Res\\SphericalRollerBearings_3.png"
+AT_PNG_SPHERICALROLLERBEARINGS_4 PNG                     "Res\\SphericalRollerBearings_4.png"
+AT_PNG_SPHERICALROLLERTHRUSTBEARINGS_0 PNG                     "Res\\SphericalRollerThrustBearings_0.png"
+AT_PNG_SPHERICALROLLERTHRUSTBEARINGS_1 PNG                     "Res\\SphericalRollerThrustBearings_1.png"
+AT_PNG_SPHERICALROLLERTHRUSTBEARINGS_2 PNG                     "Res\\SphericalRollerThrustBearings_2.png"
+AT_PNG_SPHERICALROLLERTHRUSTBEARINGS_3 PNG                     "Res\\SphericalRollerThrustBearings_3.png"
+AT_PNG_SPHERICALROLLERTHRUSTBEARINGS_4 PNG                     "Res\\SphericalRollerThrustBearings_4.png"
+AT_PNG_SPRINGWASHERS_0  PNG                     "Res\\SpringWashers_0.png"
+AT_PNG_SPRINGWASHERS_1  PNG                     "Res\\SpringWashers_1.png"
+AT_PNG_SPRINGWASHERS_2  PNG                     "Res\\SpringWashers_2.png"
+AT_PNG_SQUAREHEADBOLTS_0 PNG                     "Res\\SquareHeadBolts_0.png"
+AT_PNG_SQUAREHEADBOLTS_1 PNG                     "Res\\SquareHeadBolts_1.png"
+AT_PNG_TAPEREDROLLERBEARINGS_0 PNG                     "Res\\TaperedRollBearings_0.png"
+AT_PNG_TAPEREDROLLERBEARINGS_1 PNG                     "Res\\TaperedRollBearings_1.png"
+AT_PNG_TAPEREDROLLERBEARINGS_2 PNG                     "Res\\TaperedRollBearings_2.png"
+AT_PNG_TAPEREDROLLERBEARINGS_3 PNG                     "Res\\TaperedRollBearings_3.png"
+AT_PNG_TAPEREDROLLERBEARINGS_4 PNG                     "Res\\TaperedRollBearings_4.png"
+AT_PNG_THRUSTBALLBEARINGS_0 PNG                     "Res\\ThrustBallBearings_0.png"
+AT_PNG_THRUSTBALLBEARINGS_1 PNG                     "Res\\ThrustBallBearings_1.png"
+AT_PNG_THRUSTBALLBEARINGS_2 PNG                     "Res\\ThrustBallBearings_2.png"
+AT_PNG_THRUSTBALLBEARINGS_3 PNG                     "Res\\ThrustBallBearings_3.png"
+AT_PNG_THRUSTBALLBEARINGS_4 PNG                     "Res\\ThrustBallBearings_4.png"
+AT_PNG_ANGULARBALLBEARINGS_3 PNG                     "Res\\AngularBallBearings_3.png"
+AT_PNG_ANGULARBALLBEARINGS_4 PNG                     "Res\\AngularBallBearings_4.png"
+AT_PNG_ANGULARBALLBEARINGS_0 PNG                     "Res\\AngularBallBearings_0.png"
+AT_PNG_ANGULARBALLBEARINGS_1 PNG                     "Res\\AngularBallBearings_1.png"
+AT_PNG_ANGULARBALLBEARINGS_2 PNG                     "Res\\AngularBallBearings_2.png"
+AT_PNG_BALLWASHERS_2    PNG                     "Res\\BallWashers_2.png"
+AT_PNG_BALLWASHERS_0    PNG                     "Res\\BallWashers_0.png"
+AT_PNG_BALLWASHERS_1    PNG                     "Res\\BallWashers_1.png"
+AT_PNG_ROUNDHEADSHOULDERBOLTS_2 PNG                     "Res\\RoundHeadShoulderBolts_2.png"
+AT_PNG_ROUNDHEADSHOULDERBOLTS_0 PNG                     "Res\\RoundHeadShoulderBolts_0.png"
+AT_PNG_ROUNDHEADSHOULDERBOLTS_1 PNG                     "Res\\RoundHeadShoulderBolts_1.png"
+AT_PNG_DOUBLEDIRECTIONANGULARTHRUSTBALLBEARINGS_1 PNG                     "Res\\DoubleDirectionAngularThrustBallBearings_1.png"
+AT_PNG_DOUBLEDIRECTIONANGULARTHRUSTBALLBEARINGS_2 PNG                     "Res\\DoubleDirectionAngularThrustBallBearings_2.png"
+AT_PNG_DOUBLEDIRECTIONANGULARTHRUSTBALLBEARINGS_3 PNG                     "Res\\DoubleDirectionAngularThrustBallBearings_3.png"
+AT_PNG_DOUBLEDIRECTIONANGULARTHRUSTBALLBEARINGS_4 PNG                     "Res\\DoubleDirectionAngularThrustBallBearings_4.png"
+AT_PNG_DOUBLEDIRECTIONANGULARTHRUSTBALLBEARINGS_0 PNG                     "Res\\DoubleDirectionAngularThrustBallBearings_0.png"
+AT_PNG_PLAINBEARINGS_2  PNG                     "Res\\PlainBearings_2.png"
+AT_PNG_FILLINGSLOTBALLBEARINGS_0 PNG                     "Res\\FillingSlotBallBearings_0.png"
+AT_PNG_FILLINGSLOTBALLBEARINGS_1 PNG                     "Res\\FillingSlotBallBearings_1.png"
+AT_PNG_FILLINGSLOTBALLBEARINGS_2 PNG                     "Res\\FillingSlotBallBearings_2.png"
+AT_PNG_FILLINGSLOTBALLBEARINGS_3 PNG                     "Res\\FillingSlotBallBearings_3.png"
+AT_PNG_FILLINGSLOTBALLBEARINGS_4 PNG                     "Res\\FillingSlotBallBearings_4.png"
+AT_PNG_PLAINBEARINGS_0  PNG                     "Res\\PlainBearings_0.png"
+AT_PNG_PLAINBEARINGS_1  PNG                     "Res\\PlainBearings_1.png"
+AT_PNG_NEEDLEROLLERTHRUSTBEARINGS_0 PNG                     "Res\\NeedleRollerThrustBearings_0.png"
+AT_PNG_SOCKETHEADSELFTAPPINGBOLTS_0 PNG                     "Res\\SocketHeadSelfTappingBolts_0.png"
+AT_PNG_SOCKETHEADSELFTAPPINGBOLTS_1 PNG                     "Res\\SocketHeadSelfTappingBolts_1.png"
+AT_PNG_SOCKETHEADSELFTAPPINGBOLTS_2 PNG                     "Res\\SocketHeadSelfTappingBolts_2.png"
+AT_PNG_SOCKETHEADSHEETMETALBOLTS_0 PNG                     "Res\\SocketHeadSheetMetalBolts_0.png"
+AT_PNG_SOCKETHEADSHEETMETALBOLTS_1 PNG                     "Res\\SocketHeadSheetMetalBolts_1.png"
+AT_PNG_SOCKETHEADSHEETMETALBOLTS_2 PNG                     "Res\\SocketHeadSheetMetalBolts_2.png"
+AT_PNG_TAPEREDROLLERTHRUSTBEARINGS_2 PNG                     "Res\\TaperedRollerThrustBearings_2.png"
+AT_PNG_TAPEREDROLLERTHRUSTBEARINGS_0 PNG                     "Res\\TaperedRollerThrustBearings_0.png"
+AT_PNG_TAPEREDROLLERTHRUSTBEARINGS_1 PNG                     "Res\\TaperedRollerThrustBearings_1.png"
+AT_PNG_MAGNETOBALLBEARINGS_4 PNG                     "Res\\MagnetoBallBearings_4.png"
+AT_PNG_MAGNETOBALLBEARINGS_0 PNG                     "Res\\MagnetoBallBearings_0.png"
+AT_PNG_MAGNETOBALLBEARINGS_1 PNG                     "Res\\MagnetoBallBearings_1.png"
+AT_PNG_MAGNETOBALLBEARINGS_2 PNG                     "Res\\MagnetoBallBearings_2.png"
+AT_PNG_MAGNETOBALLBEARINGS_3 PNG                     "Res\\MagnetoBallBearings_3.png"
+AT_PNG_ROUNDEDMACHINEDKEYS_2 PNG                     "Res\\RoundedMachinedKeys_2.png"
+AT_PNG_RECTANGULARMACHINEDKEYS_0 PNG                     "Res\\RectangularMachinedKeys_0.png"
+AT_PNG_RECTANGULARMACHINEDKEYS_1 PNG                     "Res\\RectangularMachinedKeys_1.png"
+AT_PNG_RECTANGULARMACHINEDKEYS_2 PNG                     "Res\\RectangularMachinedKeys_2.png"
+AT_PNG_ROUNDEDMACHINEDKEYS_0 PNG                     "Res\\RoundedMachinedKeys_0.png"
+AT_PNG_ROUNDEDMACHINEDKEYS_1 PNG                     "Res\\RoundedMachinedKeys_1.png"
+AT_PNG_SETSCREWBOLTS_2  PNG                     "Res\\SetScrewBolts_2.png"
+AT_PNG_SETSCREWBOLTS_0  PNG                     "Res\\SetScrewBolts_0.png"
+AT_PNG_SETSCREWBOLTS_1  PNG                     "Res\\SetScrewBolts_1.png"
+AT_PNG_STUDSBOLTS_2     PNG                     "Res\\StudBolts_2.png"
+AT_PNG_STUDSBOLTS_1     PNG                     "Res\\StudBolts_1.png"
+AT_PNG_STUDSBOLTS_0     PNG                     "Res\\StudBolts_0.png"
+AT_PNG_CYLINDRICALPINS_2 PNG                     "Res\\CylindricalPins_2.png"
+AT_PNG_TAPERPINS_0      PNG                     "Res\\TaperPins_0.png"
+AT_PNG_TAPERPINS_1      PNG                     "Res\\TaperPins_1.png"
+AT_PNG_CYLINDRICALPINS_0 PNG                     "Res\\CylindricalPins_0.png"
+AT_PNG_CYLINDRICALPINS_1 PNG                     "Res\\CylindricalPins_1.png"
+AT_PNG_WOODRUFFKEYS_2   PNG                     "Res\\WoodruffKeys_2.png"
+AT_PNG_WOODRUFFKEYS_0   PNG                     "Res\\WoodruffKeys_0.png"
+AT_PNG_WOODRUFFKEYS_1   PNG                     "Res\\WoodruffKeys_1.png"
+AT_PNG_COLLARS_2        PNG                     "Res\\Collars_2.png"
+AT_PNG_COLLARS_0        PNG                     "Res\\Collars_0.png"
+AT_PNG_COLLARS_1        PNG                     "Res\\Collars_1.png"
+AT_PNG_OTHERWASHERS_2   PNG                     "Res\\OtherWashers_2.png"
+AT_PNG_OTHERBOLTS_0     PNG                     "Res\\OtherBolts_0.png"
+AT_PNG_OTHERBOLTS_1     PNG                     "Res\\OtherBolts_1.png"
+AT_PNG_OTHERBOLTS_2     PNG                     "Res\\OtherBolts_2.png"
+AT_PNG_OTHERWASHERS_0   PNG                     "Res\\OtherWashers_0.png"
+AT_PNG_OTHERWASHERS_1   PNG                     "Res\\OtherWashers_1.png"
+AT_PNG_ROUNDNUTS_3      PNG                     "Res\\RoundNuts_3.png"
+AT_PNG_ROUNDNUTS_0      PNG                     "Res\\RoundNuts_0.png"
+AT_PNG_ROUNDNUTS_1      PNG                     "Res\\RoundNuts_1.png"
+AT_PNG_ROUNDNUTS_2      PNG                     "Res\\RoundNuts_2.png"
+AT_PNG_SHEETMETALNUTS_3 PNG                     "Res\\SheetMetalNuts_3.png"
+AT_PNG_SHEETMETALNUTS_0 PNG                     "Res\\SheetMetalNuts_0.png"
+AT_PNG_SHEETMETALNUTS_1 PNG                     "Res\\SheetMetalNuts_1.png"
+AT_PNG_SHEETMETALNUTS_2 PNG                     "Res\\SheetMetalNuts_2.png"
+AT_PNG_STUDSSHEETMETALSCREWS_3 PNG                     "Res\\StudsSheetMetalScrews_3.png"
+AT_PNG_STUDSSHEETMETALSCREWS_0 PNG                     "Res\\StudsSheetMetalScrews_0.png"
+AT_PNG_STUDSSHEETMETALSCREWS_1 PNG                     "Res\\StudsSheetMetalScrews_1.png"
+AT_PNG_STUDSSHEETMETALSCREWS_2 PNG                     "Res\\StudsSheetMetalScrews_2.png"
+AT_PNG_GROOVEDPINSWITHOUTHEAD_2 PNG                     "Res\\GroovedPinsWithoutHead_2.png"
+AT_PNG_GROOVEDPINSWITHHEAD_0 PNG                     "Res\\GroovedPinsWithHead_0.png"
+AT_PNG_GROOVEDPINSWITHHEAD_1 PNG                     "Res\\GroovedPinsWithHead_1.png"
+AT_PNG_GROOVEDPINSWITHOUTHEAD_0 PNG                     "Res\\GroovedPinsWithoutHead_0.png"
+AT_PNG_GROOVEDPINSWITHOUTHEAD_1 PNG                     "Res\\GroovedPinsWithoutHead_1.png"
+AT_PNG_WINGNUTS_0       PNG                     "Res\\WingNuts_0.png"
+AT_PNG_WINGNUTS_1       PNG                     "Res\\WingNuts_1.png"
+AT_PNG_WINGNUTS_2       PNG                     "Res\\WingNuts_2.png"
+AT_PNG_CAPNUTS_2        PNG                     "Res\\CapNuts_2.png"
+AT_PNG_CAPNUTS_0        PNG                     "Res\\CapNuts_0.png"
+AT_PNG_CAPNUTS_1        PNG                     "Res\\CapNuts_1.png"
+AT_PNG_THRUSTWASHERS_2  PNG                     "Res\\ThrustWashers_2.png"
+AT_PNG_THRUSTWASHERS_0  PNG                     "Res\\ThrustWashers_0.png"
+AT_PNG_THRUSTWASHERS_1  PNG                     "Res\\ThrustWashers_1.png"
+AT_PNG_LOCKNUTS_1       PNG                     "Res\\LockNuts_1.png"
+AT_PNG_LOCKNUTS_0       PNG                     "Res\\LockNuts_0.png"
+AT_PNG_SHEETMETALNUTSBLIND_3 PNG                     "Res\\SheetMetalNutsBlind_3.png"
+AT_PNG_SHEETMETALNUTSBLIND_0 PNG                     "Res\\SheetMetalNutsBlind_0.png"
+AT_PNG_SHEETMETALNUTSBLIND_1 PNG                     "Res\\SheetMetalNutsBlind_1.png"
+AT_PNG_SHEETMETALNUTSBLIND_2 PNG                     "Res\\SheetMetalNutsBlind_2.png"
+AT_PNG_LIPSEALS_0       PNG                     "Res\\LipSeals_0.png"
+AT_PNG_LIPSEALS_1       PNG                     "Res\\LipSeals_1.png"
+AT_PNG_LIPSEALS_2       PNG                     "Res\\LipSeals_2.png"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+AT_IDD_PARAMMAPPING DLGINIT
+BEGIN
+    AT_IDC_LIST_PARAMMAPPING, 0x376, 24, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x4961, 0x0000, 0x2a60, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 
+    0
+END
+
+AT_IDD_LAYOUT DLGINIT
+BEGIN
+    AT_IDC_UPDATECTL_CATEGORY, 0x376, 24, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x233e, 0x0000, 0x0261, 0x0000, 0x0000, 
+0x0000, 0x0001, 0x0000, 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_MAINCAPTION      "Component Authoring"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_MAINCAPTION@L390
+    AT_IDS_LAYOUT           "Layout"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_LAYOUT@L391
+    AT_IDS_PARAMMAPPING     "Parameter Mapping"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_PARAMMAPPING@L392
+    AT_IDS_IMATE            "iMate"
+    AT_IDS_SELECTION        "Selection"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SELECTION@L394
+    AT_IDS_PARAMETER        "Parameter"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_PARAMETER@L395
+    AT_IDS_TBLMAPPING       "Table Mapping"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TBLMAPPING@L396
+    AT_IDS_GET_OCX_MC_ERROR "Get Member Categorization XML failed."  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_GET_OCX_MC_ERROR@L397
+    AT_IDS_BOLTS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BOLTS_IMATE_GEO_DISP_NAME_STEP0@L398
+    AT_IDS_BOLTS_IMATE_GEO_DISP_NAME_STEP1 "Cylinder Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BOLTS_IMATE_GEO_DISP_NAME_STEP1@L399
+    AT_IDS_BOLTS_IMATE_GEO_DISP_NAME_STEP2 "Orientation Plane"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BOLTS_IMATE_GEO_DISP_NAME_STEP2@L400
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_SELECTGEOMETRY   "Select Geometry"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SELECTGEOMETRY@L405
+    AT_IDS_SELECTIMATE      "Select iMate"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SELECTIMATE@L406
+    AT_IDS_WASHERS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select second edge of washer; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WASHERS_IMATE_GEO_TOOLTIPS_STEP1@L408
+    AT_IDS_BOLTS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select edge of bolt head; used for inserting as a fastener"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BOLTS_IMATE_GEO_TOOLTIPS_STEP0@L410
+    AT_IDS_BOLTS_IMATE_GEO_TOOLTIPS_STEP1 "Select the shank axis to center"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BOLTS_IMATE_GEO_TOOLTIPS_STEP1@L411
+    AT_IDS_BOLTS_IMATE_GEO_TOOLTIPS_STEP2 "Select plane for bolt alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BOLTS_IMATE_GEO_TOOLTIPS_STEP2@L412
+    AT_IDS_PLAIN_BEARINGS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select first edge of bearing"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_PLAIN_BEARINGS_IMATE_GEO_TOOLTIPS_STEP1@L414
+    AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP0 "Placement Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP0@L415
+    AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP1 "Insertion Edge 1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP1@L416
+    AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP2 "Insertion Edge 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP2@L417
+    AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP3 "Insertion Edge 3"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP3@L418
+    AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP4 "Insertion Edge 4"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_DISP_NAME_STEP4@L419
+    AT_IDS_MATE_IMATE_DISP_NAME "Define iMate"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_MATE_IMATE_DISP_NAME@L420
+    AT_IDS_INSERT_IMATE_DISP_NAME "Define iInsert"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_INSERT_IMATE_DISP_NAME@L421
+    AT_IDS_INCORRECT_SELECTION "Invalid selection."  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_INCORRECT_SELECTION@L422
+    AT_IDS_PLAIN_BEARINGS_IMATE_GEO_TOOLTIPS_STEP2 
+                            "Select second edge of bearing"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_PLAIN_BEARINGS_IMATE_GEO_TOOLTIPS_STEP2@L424
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_DRILLEDSHANKCOUNTERSUNKBOLTS_IMATE_GEO_DISP_NAME_STEP3 "Pin Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_DRILLEDSHANKCOUNTERSUNKBOLTS_IMATE_GEO_DISP_NAME_STEP3@L429
+    AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select axis for bearing alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP0@L431
+    AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP1 "Select internal edge of side 1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP1@L432
+    AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP2 "Select external edge of side 1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP2@L433
+    AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP3 "Select internal edge of side 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP3@L434
+    AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP4 "Select external edge of side 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_BEARINGS_IMATE_GEO_TOOLTIPS_STEP4@L435
+    AT_IDS_TAPERWASHERS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select circular edge on flat side of taper washer; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERWASHERS_IMATE_GEO_TOOLTIPS_STEP0@L437
+    AT_IDS_DRILLEDSHANKBOLTS_IMAGE_GEO_DISP_NAME_STEP3 "Drilled Shank Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_DRILLEDSHANKBOLTS_IMAGE_GEO_DISP_NAME_STEP3@L438
+    AT_IDS_DRILLEDSHANKCOUNTERSUNKBOLTS_IMATE_GEO_TOOLTIPS_STEP3 
+                            "Select the axis of the pin hole"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_DRILLEDSHANKCOUNTERSUNKBOLTS_IMATE_GEO_TOOLTIPS_STEP3@L440
+    AT_IDS_COTTER           "Cotter"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COTTER@L441
+    AT_IDS_DRILLEDSHANKBOLTS_IMATE_GEO_TOOLTIPS_STEP3 
+                            "Select the axis of the pin hole"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_DRILLEDSHANKBOLTS_IMATE_GEO_TOOLTIPS_STEP3@L443
+    AT_IDS_DRILLEDSHANKCLEVISPINS_IMATE_GEO_DISP_NAME_STEP3 
+                            "Drilled Shank Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_DRILLEDSHANKCLEVISPINS_IMATE_GEO_DISP_NAME_STEP3@L445
+    AT_IDS_DRILLEDSHANKCLEVISPINS_IMATE_GEO_TOOLTIPS_STEP3 
+                            "Select the axis of the pin hole"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_DRILLEDSHANKCLEVISPINS_IMATE_GEO_TOOLTIPS_STEP3@L447
+    AT_IDS_FILEINCCPATH     "The active document is in a Content Center library location. Please copy the file to a project location that is not write protected."  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_FILEINCCPATH@L448
+    AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_DISP_NAME_STEP0 "Placement Face"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_DISP_NAME_STEP0@L449
+    AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_DISP_NAME_STEP1 "Cylinder Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_DISP_NAME_STEP1@L450
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select face of countersunk for placement; used for inserting to countersunk hole"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_TOOLTIPS_STEP0@L456
+    AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select the shank axis to center"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COUNTERSUNKBOLTS_IMATE_GEO_TOOLTIPS_STEP1@L458
+    AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP0 "Placement Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP0@L459
+    AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP1 "Insertion Edge 1 "  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP1@L460
+    AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP2 "Insertion Edge 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP2@L461
+    AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP3 "Orientation Plane"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_DISP_NAME_STEP3@L462
+    AT_IDS_WRONG_DOCUMENTTYPE 
+                            "Component Authoring does not work with this kind of document."  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WRONG_DOCUMENTTYPE@L464
+    AT_IDS_AUTHORED_BY_OTHER_TOOLS 
+                            "The part has been authored by other application. If you continue to author it the existing authoring information would be lost. Are you sure you want to author this part again?"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_AUTHORED_BY_OTHER_TOOLS@L466
+    AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select axis for circlip alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP0@L468
+    AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select first edge of circlip; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP1@L470
+    AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP2 
+                            "Select second edge of circlip; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP2@L472
+    AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP3 
+                            "Select plane for circlip alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CIRCLIPS_IMATE_GEO_TOOLTIPS_STEP3@L474
+    AT_IDS_STUDSBOLTS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_STUDSBOLTS_IMATE_GEO_DISP_NAME_STEP0@L475
+    AT_IDS_CLEVISPINS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CLEVISPINS_IMATE_GEO_DISP_NAME_STEP0@L476
+    AT_IDS_CLEVISPINS_IMATE_GEO_DISP_NAME_STEP1 "Cylinder Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CLEVISPINS_IMATE_GEO_DISP_NAME_STEP1@L477
+    AT_IDS_CLEVISPINS_IMATE_GEO_DISP_NAME_STEP2 "Orientation Plane"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CLEVISPINS_IMATE_GEO_DISP_NAME_STEP2@L478
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_CLEVISPINS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select edge of clevis pin head; used for inserting as a fastener"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CLEVISPINS_IMATE_GEO_TOOLTIPS_STEP0@L484
+    AT_IDS_CLEVISPINS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select the shank axis to center"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CLEVISPINS_IMATE_GEO_TOOLTIPS_STEP1@L486
+    AT_IDS_CLEVISPINS_IMATE_GEO_TOOLTIPS_STEP2 "Select plane for alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CLEVISPINS_IMATE_GEO_TOOLTIPS_STEP2@L487
+    AT_IDS_STUDSBOLTS_IMATE_GEO_DISP_NAME_STEP1 "Placement Edge2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_STUDSBOLTS_IMATE_GEO_DISP_NAME_STEP1@L488
+    AT_IDS_COTTERPINS_IMATE_GEO_DISP_NAME_STEP0 "Orientation Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COTTERPINS_IMATE_GEO_DISP_NAME_STEP0@L489
+    AT_IDS_COTTERPINS_IMATE_GEO_DISP_NAME_STEP1 "Placement Face"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COTTERPINS_IMATE_GEO_DISP_NAME_STEP1@L490
+    AT_IDS_COTTERPINS_IMATE_GEO_TOOLTIPS_STEP0 "Select axis of cotter pin"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COTTERPINS_IMATE_GEO_TOOLTIPS_STEP0@L491
+    AT_IDS_COTTERPINS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select a planar face near head; for placement of cotter pin"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COTTERPINS_IMATE_GEO_TOOLTIPS_STEP1@L493
+    AT_IDS_STUDSBOLTS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select first edge of bolt; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_STUDSBOLTS_IMATE_GEO_TOOLTIPS_STEP0@L495
+    AT_IDS_STUDSBOLTS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select second edge of bolt; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_STUDSBOLTS_IMATE_GEO_TOOLTIPS_STEP1@L497
+    AT_IDS_CYLINDRICALPINS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CYLINDRICALPINS_IMATE_GEO_DISP_NAME_STEP0@L498
+    AT_IDS_KEYS_IMATE_GEO_DISP_NAME_STEP0 "Placement Face 1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_KEYS_IMATE_GEO_DISP_NAME_STEP0@L499
+    AT_IDS_KEYS_IMATE_GEO_DISP_NAME_STEP1 "Placement Face 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_KEYS_IMATE_GEO_DISP_NAME_STEP1@L500
+    AT_IDS_KEYS_IMATE_GEO_DISP_NAME_STEP2 "Orientation Plane"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_KEYS_IMATE_GEO_DISP_NAME_STEP2@L501
+    AT_IDS_KEYS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select face for placement; this surface seats into the key groove"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_KEYS_IMATE_GEO_TOOLTIPS_STEP0@L503
+    AT_IDS_KEYS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select a side face for alignment in key groove"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_KEYS_IMATE_GEO_TOOLTIPS_STEP1@L505
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_KEYS_IMATE_GEO_TOOLTIPS_STEP2 "Select plane for end alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_KEYS_IMATE_GEO_TOOLTIPS_STEP2@L510
+    AT_IDS_CYLINDRICALPINS_IMATE_GEO_DISP_NAME_STEP1 "Placement Edge2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CYLINDRICALPINS_IMATE_GEO_DISP_NAME_STEP1@L511
+    AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge 1 "  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP0@L512
+    AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP1 "Placement Edge 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP1@L513
+    AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP2 "Orientation Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP2@L514
+    AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP3 "Orientation Plane"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_DISP_NAME_STEP3@L515
+    AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select first edge of nut; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP0@L517
+    AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select second edge of nut; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP1@L519
+    AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP2 "Select axis for nut alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP2@L520
+    AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP3 
+                            "Select orientation plane for nut alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_NUTS_IMATE_GEO_TOOLTIPS_STEP3@L522
+    AT_IDS_CYLINDRICALPINS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select first edge of pin; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CYLINDRICALPINS_IMATE_GEO_TOOLTIPS_STEP0@L524
+    AT_IDS_SLOTTEDNUTS_IMATE_GEO_DISP_NAME_STEP4 "Pin Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SLOTTEDNUTS_IMATE_GEO_DISP_NAME_STEP4@L525
+    AT_IDS_SLOTTEDNUTS_IMATE_GEO_DISP_NAME_STEP5 "Pin Placement"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SLOTTEDNUTS_IMATE_GEO_DISP_NAME_STEP5@L526
+    AT_IDS_SLOTTEDNUTS_IMATE_GEO_DISP_NAME_STEP6 "Pin Orientation"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SLOTTEDNUTS_IMATE_GEO_DISP_NAME_STEP6@L527
+    AT_IDS_SLOTTEDNUTS_IMATE_GEO_TOOLTIPS_STEP4 
+                            "Select slot for cotter pin alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SLOTTEDNUTS_IMATE_GEO_TOOLTIPS_STEP4@L529
+    AT_IDS_SLOTTEDNUTS_IMATE_GEO_TOOLTIPS_STEP5 
+                            "Select face for cotter pin placement"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SLOTTEDNUTS_IMATE_GEO_TOOLTIPS_STEP5@L531
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_SLOTTEDNUTS_IMATE_GEO_TOOLTIPS_STEP6 
+                            "Select orientation plane for cotter pin alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SLOTTEDNUTS_IMATE_GEO_TOOLTIPS_STEP6@L537
+    AT_IDS_CYLINDRICALPINS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select second edge of pin; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CYLINDRICALPINS_IMATE_GEO_TOOLTIPS_STEP1@L539
+    AT_IDS_WASHERS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge 1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WASHERS_IMATE_GEO_DISP_NAME_STEP0@L540
+    AT_IDS_WASHERS_IMATE_GEO_DISP_NAME_STEP2 "Orientation Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WASHERS_IMATE_GEO_DISP_NAME_STEP2@L541
+    AT_IDS_WASHERS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select first edge of washer; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WASHERS_IMATE_GEO_TOOLTIPS_STEP0@L543
+    AT_IDS_WASHERS_IMATE_GEO_TOOLTIPS_STEP2 "Select axis for washer alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WASHERS_IMATE_GEO_TOOLTIPS_STEP2@L544
+    AT_IDS_TAPERPINS_IMATE_GEO_DISP_NAME_STEP2 "Placement Face"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERPINS_IMATE_GEO_DISP_NAME_STEP2@L545
+    AT_IDS_TAPERWASHERS_IMATE_GEO_DISP_NAME_STEP1 "Placement Plane"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERWASHERS_IMATE_GEO_DISP_NAME_STEP1@L546
+    AT_IDS_TAPERWASHERS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select tapered plane of washer; used for placement"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERWASHERS_IMATE_GEO_TOOLTIPS_STEP1@L548
+    AT_IDS_PUBLISHBUTTON_CAPTION "Publish Now"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_PUBLISHBUTTON_CAPTION@L549
+    AT_IDS_SELECT_INSERTIMATE_STATUSBARTEXT "Please select one insert iMate"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SELECT_INSERTIMATE_STATUSBARTEXT@L550
+    AT_IDS_SELECT_MATEIMATE_STATUSBARTEXT "Please select one mate iMate"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_SELECT_MATEIMATE_STATUSBARTEXT@L551
+    AT_IDS_TOOLTIP_OF_PUBLISH_BUTTON "Publish to Content Center"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TOOLTIP_OF_PUBLISH_BUTTON@L552
+    AT_IDS_CC_NO_WRITABLE_LIBRARY 
+                            "You do not have a Read/Write Library configured. Please check your Content Center configuration and try again."  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CC_NO_WRITABLE_LIBRARY@L554
+    AT_IDS_FILE_SAVE        "The active document is not saved. Please save the document before proceeding with Component Authoring."  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_FILE_SAVE@L555
+    AT_IDS_WASHERS_IMATE_GEO_DISP_NAME_STEP1 "Placement Edge 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WASHERS_IMATE_GEO_DISP_NAME_STEP1@L556
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_TAPERWASHERS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERWASHERS_IMATE_GEO_DISP_NAME_STEP0@L561
+    AT_IDS_TAPERPINS_IMATE_GEO_TOOLTIPS_STEP2 
+                            "Select face of pin for placement"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERPINS_IMATE_GEO_TOOLTIPS_STEP2@L563
+    AT_IDS_WOODRUFFKEYS_IMATE_GEO_DISP_NAME_STEP0 "Placement Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WOODRUFFKEYS_IMATE_GEO_DISP_NAME_STEP0@L564
+    AT_IDS_WOODRUFFKEYS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select axis for key alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WOODRUFFKEYS_IMATE_GEO_TOOLTIPS_STEP0@L566
+    AT_IDS_COLLARS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COLLARS_IMATE_GEO_DISP_NAME_STEP0@L567
+    AT_IDS_COLLARS_IMATE_GEO_DISP_NAME_STEP1 "Placement Edge2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COLLARS_IMATE_GEO_DISP_NAME_STEP1@L568
+    AT_IDS_COLLARS_IMATE_GEO_DISP_NAME_STEP2 "Orientation Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COLLARS_IMATE_GEO_DISP_NAME_STEP2@L569
+    AT_IDS_COLLARS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select first edge of collar; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COLLARS_IMATE_GEO_TOOLTIPS_STEP0@L571
+    AT_IDS_COLLARS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select second edge of collar; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COLLARS_IMATE_GEO_TOOLTIPS_STEP1@L573
+    AT_IDS_COLLARS_IMATE_GEO_TOOLTIPS_STEP2 "Select axis for collar alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_COLLARS_IMATE_GEO_TOOLTIPS_STEP2@L574
+    AT_IDS_GROOVEDPINSWITHHEAD_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_GROOVEDPINSWITHHEAD_IMATE_GEO_DISP_NAME_STEP0@L575
+    AT_IDS_GROOVEDPINSWITHHEAD_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select edge of grooved pin with head; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_GROOVEDPINSWITHHEAD_IMATE_GEO_TOOLTIPS_STEP0@L577
+    AT_IDS_CAPNUTS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CAPNUTS_IMATE_GEO_DISP_NAME_STEP0@L578
+    AT_IDS_CAPNUTS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select edge of nut; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_CAPNUTS_IMATE_GEO_TOOLTIPS_STEP0@L580
+    AT_IDS_TAPERPINS_IMATE_GEO_DISP_NAME_STEP0 "Placement Edge"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERPINS_IMATE_GEO_DISP_NAME_STEP0@L581
+    AT_IDS_TAPERPINS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select edge of pin; used for inserting"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_TAPERPINS_IMATE_GEO_TOOLTIPS_STEP0@L583
+END
+
+STRINGTABLE 
+BEGIN
+    AT_IDS_WOODRUFFKEYS_IMATE_GEO_DISP_NAME_STEP1 "Placement Face"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WOODRUFFKEYS_IMATE_GEO_DISP_NAME_STEP1@L588
+    AT_IDS_WOODRUFFKEYS_IMATE_GEO_TOOLTIPS_STEP1 
+                            "Select a side face for alignment in key groove"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_WOODRUFFKEYS_IMATE_GEO_TOOLTIPS_STEP1@L590
+    AT_IDS_LIPSEALS_IMATE_GEO_DISP_NAME_STEP0 "Placement Axis"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_LIPSEALS_IMATE_GEO_DISP_NAME_STEP0@L591
+    AT_IDS_LIPSEALS_IMATE_GEO_DISP_NAME_STEP1 "Insertion Edge 1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_LIPSEALS_IMATE_GEO_DISP_NAME_STEP1@L592
+    AT_IDS_LIPSEALS_IMATE_GEO_TOOLTIPS_STEP0 
+                            "Select axis for lip seal alignment"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_LIPSEALS_IMATE_GEO_TOOLTIPS_STEP0@L594
+    AT_IDS_LIPSEALS_IMATE_GEO_TOOLTIPS_STEP1 "Select internal edge of side 1"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_LIPSEALS_IMATE_GEO_TOOLTIPS_STEP1@L595
+    AT_IDS_LIPSEALS_IMATE_GEO_DISP_NAME_STEP2 "Insertion Edge 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_LIPSEALS_IMATE_GEO_DISP_NAME_STEP2@L596
+    AT_IDS_LIPSEALS_IMATE_GEO_TOOLTIPS_STEP2 "Select internal edge of side 2"  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_LIPSEALS_IMATE_GEO_TOOLTIPS_STEP2@L597
+    AT_IDS_ERR_CCADDIN      "The Content Center Add-In is not loaded or activated. Please load the Add-In and then activate it."  // [L10N-FAILED:es-ES] kept English: STR:AT_IDS_ERR_CCADDIN@L598
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#include "utx\UTxVersionInfoBlock.h"
+UTX_VERSION_INFO(FDUIAuthoringToolsRes)
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,7 @@
+{
+  "do_not_translate": ["iMate", "iInsert"],
+  "protect_patterns": [],
+  "terms": {
+    "de-DE": {"Content Center": "Inhaltscenter", "cotter pin": "Splint", "Add-In": "Zusatzmodul"}
+  }
+}

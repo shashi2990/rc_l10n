@@ -1,0 +1,107 @@
+{
+  "english_lines": 615,
+  "reference_lines": 615,
+  "english_units": 140,
+  "reference_units": 140,
+  "encoding": {
+    "english": "utf-8",
+    "reference": "utf-8",
+    "english_code_page": 65001,
+    "reference_code_page": 65001,
+    "english_crlf_lines": 615,
+    "reference_crlf_lines": 615
+  },
+  "units_aligned": true,
+  "translated_units": 132,
+  "unchanged_units": [
+    {
+      "uid": "AT_IDD_LAYOUT:AT_IDC_LIST_IMATEMAPPING@L71",
+      "text": "",
+      "heuristic_skip": "empty"
+    },
+    {
+      "uid": "AT_IDD_LAYOUT:AT_IDC_STATIC_PICTURE@L73",
+      "text": "",
+      "heuristic_skip": "empty"
+    },
+    {
+      "uid": "AT_IDD_LAYOUT:AT_IDC_SELECT_BUTTON@L74",
+      "text": "Button1",
+      "heuristic_skip": "identifier_like"
+    },
+    {
+      "uid": "AT_IDD_LAYOUT:AT_IDC_UPDATECTL_CATEGORY@L75",
+      "text": "",
+      "heuristic_skip": "empty"
+    },
+    {
+      "uid": "AT_IDD_PARAMMAPPING:AT_IDC_LIST_PARAMMAPPING@L83",
+      "text": "",
+      "heuristic_skip": "empty"
+    },
+    {
+      "uid": "STR:AT_IDS_LAYOUT@L391",
+      "text": "Layout",
+      "heuristic_skip": null
+    },
+    {
+      "uid": "STR:AT_IDS_IMATE@L393",
+      "text": "iMate",
+      "heuristic_skip": "only_protected_terms"
+    },
+    {
+      "uid": "STR:AT_IDS_PARAMETER@L395",
+      "text": "Parameter",
+      "heuristic_skip": null
+    }
+  ],
+  "unchanged_not_explained_by_heuristics": [
+    {
+      "uid": "STR:AT_IDS_LAYOUT@L391",
+      "text": "Layout",
+      "heuristic_skip": null
+    },
+    {
+      "uid": "STR:AT_IDS_PARAMETER@L395",
+      "text": "Parameter",
+      "heuristic_skip": null
+    }
+  ],
+  "placeholder_mismatches_in_reference": [],
+  "inconsistent_reference_translations": {},
+  "structural_differences": [
+    {
+      "line": 18,
+      "english": "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)",
+      "reference": "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_DEU)"
+    },
+    {
+      "line": 20,
+      "english": "LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US",
+      "reference": "LANGUAGE LANG_GERMAN, SUBLANG_GERMAN"
+    },
+    {
+      "line": 79,
+      "english": "AT_IDD_PARAMMAPPING DIALOGEX 0, 0, 473, 252",
+      "reference": "AT_IDD_PARAMMAPPING DIALOGEX 0, 0, 398, 172"
+    },
+    {
+      "line": 84,
+      "english": "                    \"{4EED8BFD-4B7C-49CD-AED5-50CD453E3FD7}\",WS_TABSTOP,0,0,473,252",
+      "reference": "                    \"{4EED8BFD-4B7C-49CD-AED5-50CD453E3FD7}\",WS_TABSTOP,10,10,378,152"
+    }
+  ],
+  "header_edits_reproduced_by_tool": 2,
+  "other_structural_differences": [
+    {
+      "line": 79,
+      "english": "AT_IDD_PARAMMAPPING DIALOGEX 0, 0, 473, 252",
+      "reference": "AT_IDD_PARAMMAPPING DIALOGEX 0, 0, 398, 172"
+    },
+    {
+      "line": 84,
+      "english": "                    \"{4EED8BFD-4B7C-49CD-AED5-50CD453E3FD7}\",WS_TABSTOP,0,0,473,252",
+      "reference": "                    \"{4EED8BFD-4B7C-49CD-AED5-50CD453E3FD7}\",WS_TABSTOP,10,10,378,152"
+    }
+  ]
+}
