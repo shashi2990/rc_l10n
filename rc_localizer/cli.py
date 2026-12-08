@@ -21,7 +21,7 @@ def main(argv=None) -> int:
     ap.add_argument("--reference", help="existing translation of the same file (e.g. German) used for analysis, context hints and comparison")
     ap.add_argument("--out", default="output")
     ap.add_argument("--languages", default="all", help="'all' or comma list, e.g. de-DE,fr-FR")
-    ap.add_argument("--provider", default="anthropic", help="anthropic | mock")
+    ap.add_argument("--provider", default="mock", help="mock (offline default) | anthropic (explicit opt-in)")
     ap.add_argument("--model", help="model name for the anthropic provider (or env RC_TRANSLATE_MODEL)")
     ap.add_argument("--glossary", help="JSON: {do_not_translate:[...], protect_patterns:[...], terms:{lang:{src:tgt}}}")
     ap.add_argument("--context", default="Windows desktop application UI")

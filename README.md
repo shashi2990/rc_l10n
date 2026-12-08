@@ -20,3 +20,5 @@ Only other edits: `LANGUAGE ...` and `AFX_TARG_xxx` (same as the German referenc
 Failure policy: English kept, `// [L10N-FAILED:xx]` appended on that line, error in the report, exit code 1.
 Known limits: multi-literal STRINGTABLE entries are translated per fragment (flagged `#n` ids); dialog geometry
 changes seen in the German reference (resized dialog) are reported but not reproduced; tests: `pytest tests`.
+
+Security: offline mock is now the default; use `--provider anthropic` only for approved inputs. Mock output is not a real translation. See SECURITY.md.
