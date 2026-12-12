@@ -52,6 +52,12 @@ the technical meaning; do not copy its mistakes.
 Return ONLY a JSON array: [{{"id": <int>, "text": "<translation>"}}, ...] with exactly one entry per input id."""
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Prevent API-key forwarding to another endpoint."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
 class AnthropicProvider(TranslationProvider):
     name = "anthropic"
     URL = "https://api.anthropic.com/v1/messages"
@@ -74,13 +80,13 @@ class AnthropicProvider(TranslationProvider):
         req = urllib.request.Request(self.URL, data=json.dumps(body).encode(), method="POST", headers={
             "content-type": "application/json", "x-api-key": self.api_key, "anthropic-version": "2023-06-01"})
         try:
-            with urllib.request.urlopen(req, timeout=self.timeout) as r:
+            with urllib.request.build_opener(NoRedirect()).open(req, timeout=self.timeout) as r:
                 data = json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            msg = f"HTTP {e.code}: {e.read()[:300]!r}"
+            msg = f"HTTP {e.code}"
             raise (TransientProviderError if e.code in (408, 409, 429, 500, 502, 503, 504, 529) else ProviderError)(msg)
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
-            raise TransientProviderError(str(e))
+            raise TransientProviderError("provider network failure")
         text = "".join(b.get("text", "") for b in data.get("content", []) if b.get("type") == "text")
         m = re.search(r"\[.*\]", text, re.S)
         if not m:
