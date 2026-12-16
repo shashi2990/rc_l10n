@@ -65,7 +65,11 @@ def validate_language(src: ParsedRC, out_path: str, results: Dict[str, UnitResul
     R = LangReport(lang.code, str(out_path))
     for n in extra_notes:
         R.add("encoding", "info", n)
-    raw = Path(out_path).read_bytes()
+    try:
+        raw = Path(out_path).read_bytes()
+    except OSError as exc:
+        R.add("completeness", "error", f"cannot read output file: {exc}")
+        return R
 
     # ---- 1. encoding -------------------------------------------------------------------------
     try:

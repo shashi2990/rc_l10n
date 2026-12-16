@@ -96,3 +96,11 @@ def test_validator_catches_line_loss(tmp_path):
 def test_validator_catches_lf_and_bad_bytes(tmp_path):
     rep = _mutate(tmp_path, lambda L: [l.replace("\r\n", "\n") for l in L])
     assert rep.status("encoding") == "FAIL"
+
+
+def test_missing_output_is_reported(tmp_path):
+    src = parse_text(SAMPLE)
+    report = validate_language(src, tmp_path / "missing.rc", {}, LANGS["de-DE"], P, set())
+    assert not report.passed
+    assert report.status("completeness") == "FAIL"
+    assert "cannot read output file" in report.issues[0].message
