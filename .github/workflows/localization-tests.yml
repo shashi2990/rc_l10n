@@ -1,0 +1,43 @@
+name: RC localization tests
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Compile Python sources
+        id: syntax
+        run: python -m compileall -q .
+      - name: Install test dependencies
+        id: deps
+        run: python -m pip install pytest==8.3.5
+      - name: Execute offline tests
+        id: tests
+        run: python -m pytest -q tests --junitxml=ci-results/junit.xml
+      - name: Publish CI report
+        if: always()
+        run: >-
+          python ci/report_results.py --scope "RC localization regression tests using offline mock provider"
+          --check "Python syntax=${{ steps.syntax.outcome }}"
+          --check "Test dependencies=${{ steps.deps.outcome }}"
+          --check "Offline tests=${{ steps.tests.outcome }}"
+          --junit "ci-results/junit.xml"
+      - name: Upload CI results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-results
+          path: |
+            ci-results/
+          if-no-files-found: warn
+          retention-days: 14
